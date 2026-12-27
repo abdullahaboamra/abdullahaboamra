@@ -34,8 +34,8 @@
 ```yaml
 User: Abdullah Abo Amra
 Role: Computer Systems Engineer
-Specialization: Front-End Development & Systems Architecture
-Core_Languages: [C++, Java, JavaScript, Python]
+Specialization: Front-End Development 
+Core_Languages: [C++, Java, JavaScript, Html , Css , React , Tailwind CSS  ]
 Environment: Linux / Windows
 Focus: Problem Solving | Data Structures | Web Performance
 Motto: "One accurate measurement is worth more than a thousand expert opinions."
